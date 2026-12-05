@@ -1,0 +1,509 @@
+
+/* =================================
+   RESUMECRAFT - PROFESSIONAL TEMPLATES
+================================= */
+
+.resume-preview {
+    --accent: #2563eb;
+    --heading: #172b4d;
+    --body: #475569;
+    --muted: #64748b;
+    --line: #e2e8f0;
+
+    width: 100%;
+    min-height: 1123px;
+    padding: 48px 52px;
+    background: #ffffff;
+    color: var(--body);
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 13px;
+    line-height: 1.65;
+    overflow-wrap: anywhere;
+    box-shadow: 0 12px 45px rgba(0, 0, 0, 0.2);
+}
+
+.resume-preview * {
+    box-sizing: border-box;
+}
+
+.resume-header {
+    margin-bottom: 28px;
+    padding-bottom: 20px;
+    border-bottom: 1px solid var(--line);
+}
+
+.resume-name {
+    margin: 0 0 5px;
+    color: var(--heading);
+    font-size: 32px;
+    line-height: 1.2;
+    font-weight: 750;
+    letter-spacing: -0.8px;
+}
+
+.resume-title {
+    margin: 0 0 13px;
+    color: var(--accent);
+    font-size: 16px;
+    font-weight: 600;
+}
+
+.resume-contact {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 7px 12px;
+    color: var(--muted);
+    font-size: 11px;
+}
+
+.resume-contact a {
+    color: var(--accent);
+    text-decoration: none;
+    overflow-wrap: anywhere;
+}
+
+.resume-contact a:hover {
+    text-decoration: underline;
+}
+
+.contact-separator {
+    color: #cbd5e1;
+}
+
+.resume-section {
+    margin-top: 23px;
+    min-width: 0;
+}
+
+.resume-section-title {
+    margin: 0 0 13px;
+    padding-bottom: 7px;
+    color: var(--heading);
+    border-bottom: 1px solid var(--line);
+    font-size: 14px;
+    font-weight: 750;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+}
+
+.resume-item {
+    margin-bottom: 15px;
+    break-inside: avoid;
+}
+
+.resume-item-title {
+    margin: 0 0 3px;
+    color: #1e293b;
+    font-size: 13px;
+    font-weight: 700;
+    line-height: 1.5;
+}
+
+.resume-item-subtitle {
+    margin: 0 0 4px;
+    color: #475569;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.resume-item-description {
+    margin: 3px 0;
+    color: var(--body);
+    font-size: 12px;
+    line-height: 1.65;
+}
+
+.resume-date {
+    color: var(--muted);
+    font-size: 11px;
+}
+
+.resume-skills {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 7px;
+}
+
+/* =================================
+   1. MODERN EXECUTIVE
+   Premium navy and gold
+================================= */
+
+.template-modern {
+    --accent: #b18a43;
+    --heading: #14213d;
+    --body: #475569;
+    --muted: #64748b;
+    --line: #e8dfcd;
+
+    display: grid;
+    grid-template-columns: 1.15fr 0.85fr;
+    column-gap: 30px;
+    align-content: start;
+    border-top: 6px solid #b18a43;
+}
+
+.template-modern .resume-header {
+    grid-column: 1 / -1;
+    margin: -48px -52px 5px;
+    padding: 40px 52px 28px;
+    background: #14213d;
+    border-bottom: 4px solid #b18a43;
+}
+
+.template-modern .resume-name {
+    color: #ffffff;
+    font-size: 36px;
+    letter-spacing: -1px;
+}
+
+.template-modern .resume-title {
+    color: #dfc48e;
+}
+
+.template-modern .resume-contact {
+    color: #d4dce8;
+}
+
+.template-modern .resume-contact a {
+    color: #dfc48e;
+}
+
+.template-modern .contact-separator {
+    color: #9ca9bb;
+}
+
+.template-modern .resume-section {
+    margin-top: 21px;
+}
+
+.template-modern .resume-section-title {
+    color: #9b7534;
+    border-bottom: 1px solid #d8c69f;
+    font-size: 12px;
+    letter-spacing: 1.4px;
+}
+
+.template-modern .resume-item-title {
+    color: #14213d;
+}
+
+.template-modern .resume-item-subtitle {
+    color: #9b7534;
+}
+
+/* Summary spans both columns */
+
+.template-modern .resume-section:nth-child(2) {
+    grid-column: 1 / -1;
+}
+
+/* =================================
+   2. CLASSIC ELITE
+   ATS-friendly single column
+================================= */
+
+.template-ats {
+    --accent: #222222;
+    --heading: #111111;
+    --body: #333333;
+    --muted: #555555;
+    --line: #b8b8b8;
+
+    display: block;
+    font-family: Arial, Helvetica, sans-serif;
+    color: #222222;
+    border-top: 3px solid #333333;
+}
+
+.template-ats .resume-header {
+    text-align: center;
+    border-bottom: 1px solid #555555;
+}
+
+.template-ats .resume-name {
+    color: #111111;
+    font-size: 29px;
+    letter-spacing: 0;
+}
+
+.template-ats .resume-title {
+    color: #333333;
+}
+
+.template-ats .resume-contact {
+    justify-content: center;
+    color: #333333;
+}
+
+.template-ats .resume-contact a {
+    color: #222222;
+}
+
+.template-ats .resume-section {
+    margin-top: 21px;
+}
+
+.template-ats .resume-section-title {
+    color: #222222;
+    border-bottom: 1px solid #555555;
+    font-size: 13px;
+    letter-spacing: 0.7px;
+}
+
+.template-ats .resume-item-title {
+    color: #111111;
+}
+
+.template-ats .resume-item-subtitle {
+    color: #333333;
+}
+
+/* =================================
+   3. MINIMALIST SIGNATURE
+   Elegant editorial style
+================================= */
+
+.template-minimal {
+    --accent: #64748b;
+    --heading: #202020;
+    --body: #454545;
+    --muted: #777777;
+    --line: #dedede;
+
+    display: block;
+    padding: 58px 60px;
+    border-top: 3px solid #333333;
+    font-family: Georgia, "Times New Roman", serif;
+    color: #333333;
+}
+
+.template-minimal .resume-header {
+    margin-bottom: 38px;
+    padding-bottom: 24px;
+    border-bottom: 1px solid #d8d8d8;
+}
+
+.template-minimal .resume-name {
+    color: #202020;
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 37px;
+    font-weight: 500;
+    letter-spacing: -1.2px;
+}
+
+.template-minimal .resume-title {
+    color: #777777;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 14px;
+    font-weight: 400;
+    letter-spacing: 1px;
+}
+
+.template-minimal .resume-contact {
+    color: #777777;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.template-minimal .resume-contact a {
+    color: #555555;
+}
+
+.template-minimal .resume-section {
+    margin-top: 29px;
+}
+
+.template-minimal .resume-section-title {
+    color: #777777;
+    border-bottom: 1px solid #d8d8d8;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 11px;
+    letter-spacing: 2px;
+}
+
+.template-minimal .resume-item-title {
+    color: #222222;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.template-minimal .resume-item-subtitle {
+    color: #777777;
+}
+
+.template-minimal .resume-item-description {
+    color: #454545;
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 12px;
+    line-height: 1.8;
+}
+
+/* =================================
+   4. DEVELOPER SIGNATURE
+   Premium technology style
+================================= */
+
+.template-developer {
+    --accent: #2563eb;
+    --heading: #172554;
+    --body: #334155;
+    --muted: #64748b;
+    --line: #dbeafe;
+
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    column-gap: 26px;
+    align-content: start;
+    padding-top: 0;
+    border-top: none;
+}
+
+.template-developer .resume-header {
+    grid-column: 1 / -1;
+    margin: 0 -52px 22px;
+    padding: 40px 52px 28px;
+    background: #101b33;
+    border-bottom: 4px solid #3b82f6;
+}
+
+.template-developer .resume-name {
+    color: #ffffff;
+    font-size: 34px;
+}
+
+.template-developer .resume-title {
+    color: #60a5fa;
+}
+
+.template-developer .resume-contact {
+    color: #cbd5e1;
+}
+
+.template-developer .resume-contact a {
+    color: #67e8f9;
+}
+
+.template-developer .contact-separator {
+    color: #64748b;
+}
+
+.template-developer .resume-section {
+    margin-top: 21px;
+}
+
+.template-developer .resume-section-title {
+    color: #2563eb;
+    border-bottom: 1px solid #bfdbfe;
+    font-size: 12px;
+    letter-spacing: 1.3px;
+}
+
+.template-developer .resume-item-title {
+    color: #172554;
+}
+
+.template-developer .resume-item-subtitle {
+    color: #2563eb;
+}
+
+/* Summary spans both columns */
+
+.template-developer .resume-section:nth-child(2) {
+    grid-column: 1 / -1;
+}
+
+/* =================================
+   EMPTY STATE
+================================= */
+
+.preview-empty {
+    padding: 50px 20px;
+    color: #64748b;
+    text-align: center;
+}
+
+/* =================================
+   RESPONSIVE
+================================= */
+
+@media (max-width: 700px) {
+    .resume-preview {
+        min-height: auto;
+        padding: 28px 22px;
+    }
+
+    .resume-name {
+        font-size: 26px;
+    }
+
+    .template-modern,
+    .template-developer {
+        display: block;
+    }
+
+    .template-modern .resume-header {
+        margin: -28px -22px 22px;
+        padding: 30px 22px 23px;
+    }
+
+    .template-developer .resume-header {
+        margin: 0 -22px 24px;
+        padding: 30px 22px 23px;
+    }
+
+    .template-modern .resume-name,
+    .template-developer .resume-name {
+        font-size: 27px;
+    }
+
+    .template-minimal {
+        padding: 32px 24px;
+    }
+
+    .resume-contact {
+        gap: 6px 9px;
+    }
+}
+
+/* =================================
+   PRINT
+================================= */
+
+@media print {
+    @page {
+        size: A4;
+        margin: 12mm;
+    }
+
+    .resume-preview {
+        width: 100%;
+        min-height: auto;
+        margin: 0;
+        box-shadow: none;
+        overflow: visible;
+    }
+
+    .resume-section {
+        break-inside: auto;
+    }
+
+    .resume-item {
+        break-inside: avoid;
+    }
+
+    .template-modern .resume-header,
+    .template-developer .resume-header {
+        print-color-adjust: exact;
+        -webkit-print-color-adjust: exact;
+    }
+
+    .template-modern,
+    .template-developer {
+        print-color-adjust: exact;
+        -webkit-print-color-adjust: exact;
+    }
+
+    .resume-contact a {
+        text-decoration: none;
+    }
+}

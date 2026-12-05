@@ -1,0 +1,878 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="referrer" content="no-referrer">
+    <meta name="description" content="Create a professional resume using ResumeCraft.">
+
+    <title>Resume Builder | ResumeCraft</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/builder.css">
+    <link rel="stylesheet" href="css/templates.css">
+    <link rel="stylesheet" href="css/responsive.css">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+
+    <header class="navbar">
+
+        <a href="index.html" class="logo">
+            <span class="logo-icon">R</span>
+            ResumeCraft<span class="logo-dot">.</span>
+        </a>
+
+        <nav class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="privacy.html">Privacy</a>
+        </nav>
+
+        <div class="builder-nav-actions">
+
+            <span class="save-status" id="saveStatus">
+                Not saved yet
+            </span>
+
+            <button type="button" class="clear-button" id="clearBtn">
+                Clear Data
+            </button>
+
+        </div>
+
+    </header>
+
+
+    <!-- Main Builder -->
+
+    <main class="builder-container">
+
+        <section class="builder-heading">
+
+            <div>
+                <span class="eyebrow">RESUME WORKSPACE</span>
+
+                <h1>Create Your <span>Professional Resume</span></h1>
+
+                <p>
+                    Complete your details and generate your professional resume.
+                </p>
+            </div>
+
+            <div class="privacy-indicator">
+                <span>●</span>
+                Your information stays in your browser
+            </div>
+
+        </section>
+
+
+        <div class="builder-layout">
+
+            <section class="editor-panel">
+
+                <div class="editor-heading">
+                    <div>
+                        <span class="eyebrow">STEP 01</span>
+                        <h2>Personalize Your Resume</h2>
+                    </div>
+
+                    <span class="editor-icon">✎</span>
+                </div>
+
+
+                <form id="resumeForm" autocomplete="on">
+
+
+                    <!-- PERSONAL INFORMATION -->
+
+                    <section class="form-section">
+
+                        <div class="form-section-heading">
+                            <span class="section-number">01</span>
+
+                            <div>
+                                <h3>Personal Information</h3>
+                                <p>Tell employers about yourself.</p>
+                            </div>
+                        </div>
+
+                        <div class="form-grid">
+
+                            <div class="form-group full-width">
+                                <label for="fullName">Full Name *</label>
+
+                                <input
+                                    type="text"
+                                    id="fullName"
+                                    name="fullName"
+                                    maxlength="80"
+                                    placeholder="Enter your full name"
+                                    autocomplete="name"
+                                    required
+                                >
+                            </div>
+
+                            <div class="form-group full-width">
+                                <label for="jobTitle">Professional Title</label>
+
+                                <input
+                                    type="text"
+                                    id="jobTitle"
+                                    name="jobTitle"
+                                    maxlength="100"
+                                    placeholder="Example: Software Developer"
+                                >
+                            </div>
+
+                            <div class="form-group">
+                                <label for="email">Email Address *</label>
+
+                                <input
+                                    type="email"
+                                    id="email"
+                                    name="email"
+                                    maxlength="254"
+                                    placeholder="example@email.com"
+                                    autocomplete="email"
+                                    required
+                                >
+                            </div>
+
+                            <div class="form-group">
+                                <label for="phone">Phone Number</label>
+
+                                <input
+                                    type="tel"
+                                    id="phone"
+                                    name="phone"
+                                    placeholder="Enter your phone number"
+                                    autocomplete="tel"
+                                >
+                            </div>
+
+                            <div class="form-group full-width">
+                                <label for="location">Location</label>
+
+                                <input
+                                    type="text"
+                                    id="location"
+                                    name="location"
+                                    maxlength="100"
+                                    placeholder="City, Country"
+                                >
+                            </div>
+
+                            <div class="form-group">
+                                <label for="linkedin">LinkedIn URL</label>
+
+                                <input
+                                    type="url"
+                                    id="linkedin"
+                                    name="linkedin"
+                                    maxlength="300"
+                                    placeholder="https://linkedin.com/in/..."
+                                >
+                            </div>
+
+                            <div class="form-group">
+                                <label for="github">GitHub URL</label>
+
+                                <input
+                                    type="url"
+                                    id="github"
+                                    name="github"
+                                    maxlength="300"
+                                    placeholder="https://github.com/..."
+                                >
+                            </div>
+
+                            <div class="form-group full-width">
+                                <label for="portfolio">Portfolio URL</label>
+
+                                <input
+                                    type="url"
+                                    id="portfolio"
+                                    name="portfolio"
+                                    maxlength="300"
+                                    placeholder="https://yourportfolio.com"
+                                >
+                            </div>
+
+                        </div>
+
+                    </section>
+
+
+                    <!-- PROFESSIONAL SUMMARY -->
+
+                    <section class="form-section">
+
+                        <div class="form-section-heading">
+                            <span class="section-number">02</span>
+
+                            <div>
+                                <h3>Professional Summary</h3>
+                                <p>Introduce your professional background.</p>
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+
+                            <label for="summary">Career Summary</label>
+
+                            <textarea
+                                id="summary"
+                                name="summary"
+                                rows="5"
+                                maxlength="1500"
+                                placeholder="Write a short professional introduction..."
+                            ></textarea>
+
+                        </div>
+
+                    </section>
+
+
+                    <!-- EDUCATION -->
+
+                    <section class="form-section">
+
+                        <div class="form-section-heading">
+                            <span class="section-number">03</span>
+
+                            <div>
+                                <h3>Education</h3>
+                                <p>Add your academic qualifications.</p>
+                            </div>
+                        </div>
+
+                        <div id="educationContainer">
+
+                            <div class="entry-card">
+
+                                <div class="entry-card-heading">
+                                    <strong>Education 1</strong>
+
+                                    <button
+                                        type="button"
+                                        class="remove-entry"
+                                        data-remove
+                                    >
+                                        Remove
+                                    </button>
+                                </div>
+
+                                <div class="form-grid">
+
+                                    <div class="form-group full-width">
+                                        <label>Degree</label>
+
+                                        <input
+                                            type="text"
+                                            name="degree"
+                                            maxlength="120"
+                                            placeholder="B.Tech Computer Engineering"
+                                        >
+                                    </div>
+
+                                    <div class="form-group full-width">
+                                        <label>College / University</label>
+
+                                        <input
+                                            type="text"
+                                            name="college"
+                                            maxlength="150"
+                                            placeholder="University name"
+                                        >
+                                    </div>
+
+                                    <div class="form-group">
+                                        <label>CGPA / Percentage</label>
+
+                                        <input
+                                            type="text"
+                                            name="grade"
+                                            maxlength="30"
+                                            placeholder="7.6 CGPA"
+                                        >
+                                    </div>
+
+                                    <div class="form-group">
+                                        <label>Start Year</label>
+
+                                        <input
+                                            type="text"
+                                            name="eduStart"
+                                            maxlength="4"
+                                            inputmode="numeric"
+                                            placeholder="2024"
+                                        >
+                                    </div>
+
+                                    <div class="form-group">
+                                        <label>Graduation Year</label>
+
+                                        <input
+                                            type="text"
+                                            name="eduEnd"
+                                            maxlength="4"
+                                            inputmode="numeric"
+                                            placeholder="2028"
+                                        >
+                                    </div>
+
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                        <button
+                            type="button"
+                            class="add-entry"
+                            data-add="education"
+                        >
+                            + Add Education
+                        </button>
+
+                    </section>
+
+
+                    <!-- TECHNICAL SKILLS -->
+
+                    <section class="form-section">
+
+                        <div class="form-section-heading">
+                            <span class="section-number">04</span>
+
+                            <div>
+                                <h3>Technical Skills</h3>
+                                <p>Highlight your technical abilities.</p>
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="programmingSkills">
+                                Programming Languages
+                            </label>
+
+                            <textarea
+                                id="programmingSkills"
+                                name="programmingSkills"
+                                rows="2"
+                                maxlength="500"
+                                placeholder="Python, Java, C++, JavaScript"
+                            ></textarea>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="webSkills">Web Technologies</label>
+
+                            <textarea
+                                id="webSkills"
+                                name="webSkills"
+                                rows="2"
+                                maxlength="500"
+                                placeholder="HTML, CSS, JavaScript, AngularJS"
+                            ></textarea>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="databaseSkills">
+                                Databases and Tools
+                            </label>
+
+                            <textarea
+                                id="databaseSkills"
+                                name="databaseSkills"
+                                rows="2"
+                                maxlength="500"
+                                placeholder="MySQL, Git, GitHub, VS Code"
+                            ></textarea>
+                        </div>
+
+                    </section>
+
+
+                    <!-- PROJECTS -->
+
+                    <section class="form-section">
+
+                        <div class="form-section-heading">
+                            <span class="section-number">05</span>
+
+                            <div>
+                                <h3>Projects</h3>
+                                <p>Showcase your development work.</p>
+                            </div>
+                        </div>
+
+                        <div id="projectsContainer">
+
+                            <div class="entry-card">
+
+                                <div class="entry-card-heading">
+                                    <strong>Project 1</strong>
+
+                                    <button
+                                        type="button"
+                                        class="remove-entry"
+                                        data-remove
+                                    >
+                                        Remove
+                                    </button>
+                                </div>
+
+                                <div class="form-grid">
+
+                                    <div class="form-group full-width">
+                                        <label>Project Name</label>
+
+                                        <input
+                                            type="text"
+                                            name="projectName"
+                                            maxlength="120"
+                                            placeholder="Resume Builder"
+                                        >
+                                    </div>
+
+                                    <div class="form-group full-width">
+                                        <label>Project Description</label>
+
+                                        <textarea
+                                            name="projectDescription"
+                                            rows="3"
+                                            maxlength="1000"
+                                            placeholder="Describe your project..."
+                                        ></textarea>
+                                    </div>
+
+                                    <div class="form-group full-width">
+                                        <label>Technologies Used</label>
+
+                                        <input
+                                            type="text"
+                                            name="projectTechnologies"
+                                            maxlength="300"
+                                            placeholder="HTML, CSS, JavaScript"
+                                        >
+                                    </div>
+
+                                    <div class="form-group full-width">
+                                        <label>Project URL</label>
+
+                                        <input
+                                            type="url"
+                                            name="projectUrl"
+                                            maxlength="300"
+                                            placeholder="https://github.com/..."
+                                        >
+                                    </div>
+
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                        <button
+                            type="button"
+                            class="add-entry"
+                            data-add="projects"
+                        >
+                            + Add Project
+                        </button>
+
+                    </section>
+
+
+                    <!-- WORK EXPERIENCE -->
+
+                    <section class="form-section">
+
+                        <div class="form-section-heading">
+                            <span class="section-number">06</span>
+
+                            <div>
+                                <h3>Work Experience</h3>
+                                <p>Add internships and employment.</p>
+                            </div>
+                        </div>
+
+                        <div id="experienceContainer">
+
+                            <div class="entry-card">
+
+                                <div class="entry-card-heading">
+                                    <strong>Experience 1</strong>
+
+                                    <button
+                                        type="button"
+                                        class="remove-entry"
+                                        data-remove
+                                    >
+                                        Remove
+                                    </button>
+                                </div>
+
+                                <div class="form-grid">
+
+                                    <div class="form-group">
+                                        <label>Job Title</label>
+
+                                        <input
+                                            type="text"
+                                            name="job"
+                                            maxlength="120"
+                                            placeholder="Web Development Intern"
+                                        >
+                                    </div>
+
+                                    <div class="form-group">
+                                        <label>Company</label>
+
+                                        <input
+                                            type="text"
+                                            name="company"
+                                            maxlength="150"
+                                            placeholder="Company name"
+                                        >
+                                    </div>
+
+                                    <div class="form-group">
+                                        <label>Start Date</label>
+
+                                        <input
+                                            type="text"
+                                            name="workStart"
+                                            maxlength="30"
+                                            placeholder="June 2026"
+                                        >
+                                    </div>
+
+                                    <div class="form-group">
+                                        <label>End Date</label>
+
+                                        <input
+                                            type="text"
+                                            name="workEnd"
+                                            maxlength="30"
+                                            placeholder="August 2026"
+                                        >
+                                    </div>
+
+                                    <div class="form-group full-width">
+                                        <label>Responsibilities</label>
+
+                                        <textarea
+                                            name="responsibilities"
+                                            rows="3"
+                                            maxlength="1000"
+                                            placeholder="Describe your work..."
+                                        ></textarea>
+                                    </div>
+
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                        <button
+                            type="button"
+                            class="add-entry"
+                            data-add="experience"
+                        >
+                            + Add Experience
+                        </button>
+
+                    </section>
+
+
+                    <!-- CERTIFICATIONS -->
+
+                    <section class="form-section">
+
+                        <div class="form-section-heading">
+                            <span class="section-number">07</span>
+
+                            <div>
+                                <h3>Certifications</h3>
+                                <p>Add courses and certificates.</p>
+                            </div>
+                        </div>
+
+                        <div id="certificationsContainer">
+
+                            <div class="entry-card">
+
+                                <div class="entry-card-heading">
+                                    <strong>Certification 1</strong>
+
+                                    <button
+                                        type="button"
+                                        class="remove-entry"
+                                        data-remove
+                                    >
+                                        Remove
+                                    </button>
+                                </div>
+
+                                <div class="form-grid">
+
+                                    <div class="form-group">
+                                        <label>Certificate Name</label>
+
+                                        <input
+                                            type="text"
+                                            name="certificateName"
+                                            maxlength="150"
+                                            placeholder="Python for Data Science"
+                                        >
+                                    </div>
+
+                                    <div class="form-group">
+                                        <label>Issuing Organization</label>
+
+                                        <input
+                                            type="text"
+                                            name="issuer"
+                                            maxlength="150"
+                                            placeholder="Organization name"
+                                        >
+                                    </div>
+
+                                    <div class="form-group">
+                                        <label>Completion Date</label>
+
+                                        <input
+                                            type="text"
+                                            name="certificateDate"
+                                            maxlength="30"
+                                            placeholder="October 2026"
+                                        >
+                                    </div>
+
+                                    <div class="form-group">
+                                        <label>Certificate URL</label>
+
+                                        <input
+                                            type="url"
+                                            name="certificateUrl"
+                                            maxlength="300"
+                                            placeholder="https://..."
+                                        >
+                                    </div>
+
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                        <button
+                            type="button"
+                            class="add-entry"
+                            data-add="certifications"
+                        >
+                            + Add Certification
+                        </button>
+
+                    </section>
+
+
+                    <!-- ACHIEVEMENTS -->
+
+                    <section class="form-section">
+
+                        <div class="form-section-heading">
+                            <span class="section-number">08</span>
+
+                            <div>
+                                <h3>Achievements</h3>
+                                <p>Highlight your accomplishments.</p>
+                            </div>
+                        </div>
+
+                        <div id="achievementsContainer">
+
+                            <div class="entry-card">
+
+                                <div class="entry-card-heading">
+                                    <strong>Achievement 1</strong>
+
+                                    <button
+                                        type="button"
+                                        class="remove-entry"
+                                        data-remove
+                                    >
+                                        Remove
+                                    </button>
+                                </div>
+
+                                <div class="form-group">
+                                    <label>Achievement Title</label>
+
+                                    <input
+                                        type="text"
+                                        name="achievementTitle"
+                                        maxlength="150"
+                                        placeholder="Achievement name"
+                                    >
+                                </div>
+
+                                <div class="form-group">
+                                    <label>Description</label>
+
+                                    <textarea
+                                        name="achievementDescription"
+                                        rows="2"
+                                        maxlength="500"
+                                        placeholder="Describe your achievement..."
+                                    ></textarea>
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                        <button
+                            type="button"
+                            class="add-entry"
+                            data-add="achievements"
+                        >
+                            + Add Achievement
+                        </button>
+
+                    </section>
+
+
+                    <!-- LANGUAGES -->
+
+                    <section class="form-section">
+
+                        <div class="form-section-heading">
+                            <span class="section-number">09</span>
+
+                            <div>
+                                <h3>Languages</h3>
+                                <p>Add languages you know.</p>
+                            </div>
+                        </div>
+
+                        <div id="languagesContainer">
+
+                            <div class="entry-card">
+
+                                <div class="entry-card-heading">
+                                    <strong>Language 1</strong>
+
+                                    <button
+                                        type="button"
+                                        class="remove-entry"
+                                        data-remove
+                                    >
+                                        Remove
+                                    </button>
+                                </div>
+
+                                <div class="form-grid">
+
+                                    <div class="form-group">
+                                        <label>Language</label>
+
+                                        <input
+                                            type="text"
+                                            name="language"
+                                            maxlength="60"
+                                            placeholder="English"
+                                        >
+                                    </div>
+
+                                    <div class="form-group">
+                                        <label>Proficiency</label>
+
+                                        <select name="proficiency">
+                                            <option value="">Select level</option>
+                                            <option value="Basic">Basic</option>
+                                            <option value="Intermediate">Intermediate</option>
+                                            <option value="Professional">Professional</option>
+                                            <option value="Fluent">Fluent</option>
+                                            <option value="Native">Native</option>
+                                        </select>
+                                    </div>
+
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                        <button
+                            type="button"
+                            class="add-entry"
+                            data-add="languages"
+                        >
+                            + Add Language
+                        </button>
+
+                    </section>
+
+
+                    <!-- GENERATE RESUME -->
+
+                    <div class="generate-section">
+
+                        <p>
+                            Review your information before generating your resume.
+                        </p>
+
+                        <button type="submit" class="generate-button">
+                            <span>Generate Resume</span>
+                            <span>→</span>
+                        </button>
+
+                    </div>
+
+                </form>
+
+            </section>
+
+        </div>
+
+    </main>
+
+
+    <!-- FOOTER -->
+
+    <footer class="footer">
+
+        <a href="index.html" class="logo">
+            <span class="logo-icon">R</span>
+            ResumeCraft<span class="logo-dot">.</span>
+        </a>
+
+        <p>
+            Build your professional identity. Create your future.
+        </p>
+
+        <div class="footer-bottom">
+            © <span id="currentYear"></span> ResumeCraft.
+        </div>
+
+    </footer>
+
+
+    <!-- JAVASCRIPT -->
+
+    <script src="js/app.js"></script>
+    <script src="js/builder.js"></script>
+
+</body>
+
+</html>

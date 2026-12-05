@@ -1,0 +1,245 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Review, customize and download your professional resume with ResumeCraft.">
+
+    <title>Review Resume | ResumeCraft</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/review.css">
+    <link rel="stylesheet" href="css/templates.css">
+    <link rel="stylesheet" href="css/responsive.css">
+</head>
+
+<body>
+
+    <!-- NAVIGATION -->
+
+    <nav class="navbar">
+
+        <a href="index.html" class="logo">
+            <span class="logo-icon">R</span>
+            ResumeCraft<span class="logo-dot">.</span>
+        </a>
+
+        <div class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="builder.html">Builder</a>
+        </div>
+
+    </nav>
+
+
+    <!-- REVIEW PAGE -->
+
+    <main class="review-container">
+
+        <!-- PAGE HEADING -->
+
+        <section class="review-heading">
+
+            <span class="eyebrow">YOUR RESUME IS READY</span>
+
+            <h1>Review Your Resume</h1>
+
+            <p>
+                Check your information, select a template,
+                and download your professional resume.
+            </p>
+
+        </section>
+
+
+        <!-- ACTION BAR -->
+
+        <section class="review-toolbar">
+
+            <div class="review-template">
+
+                <label for="reviewTemplateSelect">
+                    Select Resume Template
+                </label>
+
+                <select id="reviewTemplateSelect">
+
+                    <option value="modern">
+                        Modern Professional
+                    </option>
+
+                    <option value="ats">
+                        Classic ATS-Friendly
+                    </option>
+
+                    <option value="minimal">
+                        Minimalist
+                    </option>
+
+                    <option value="developer">
+                        Developer Portfolio
+                    </option>
+
+                </select>
+
+            </div>
+
+
+            <div class="review-actions">
+
+                <button type="button" id="editResumeBtn" class="edit-resume-btn">
+                    Edit Resume
+                </button>
+
+                <button type="button" id="downloadPdfBtn" class="download-pdf-btn">
+                    Download PDF
+                </button>
+
+            </div>
+
+        </section>
+
+
+        <!-- RESUME PREVIEW -->
+
+        <section class="resume-document-section">
+
+            <div class="document-heading">
+
+                <h2>Resume Preview</h2>
+
+                <span class="document-status" id="generationStatus">
+                    Ready for review
+                </span>
+
+            </div>
+
+
+            <div class="document-wrapper">
+
+                <article
+                    id="resumeDocument"
+                    class="resume-preview template-modern"
+                    aria-label="Generated resume">
+
+                    <div class="preview-empty">
+
+                        <div class="preview-empty-icon">
+                            📄
+                        </div>
+
+                        <h3>Your Resume Will Appear Here</h3>
+
+                        <p>
+                            Complete the resume form and select
+                            Generate Resume to see your resume.
+                        </p>
+
+                    </div>
+
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!-- ATS CHECKLIST -->
+
+        <section class="review-ats-panel">
+
+            <div class="ats-heading">
+
+                <span class="ats-icon">✓</span>
+
+                <h2>Resume Completeness Checklist</h2>
+
+            </div>
+
+            <p class="ats-note">
+                Check whether important resume sections contain information.
+                This is a basic completeness check, not a guaranteed ATS score.
+            </p>
+
+            <ul id="atsChecklist">
+
+                <li data-check="contact">
+                    <span>○</span>
+                    Contact Information
+                </li>
+
+                <li data-check="summary">
+                    <span>○</span>
+                    Professional Summary
+                </li>
+
+                <li data-check="education">
+                    <span>○</span>
+                    Education
+                </li>
+
+                <li data-check="skills">
+                    <span>○</span>
+                    Technical Skills
+                </li>
+
+                <li data-check="projects">
+                    <span>○</span>
+                    Projects
+                </li>
+
+            </ul>
+
+        </section>
+
+
+        <!-- PRIVACY NOTE -->
+
+        <section class="review-privacy">
+
+            <span>🔒</span>
+
+            <p>
+                Your resume is processed locally in your browser.
+                Your personal information is not uploaded to a server
+                by ResumeCraft.
+            </p>
+
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+
+    <footer class="footer">
+
+        <div class="footer-bottom">
+
+            <p>
+                © <span id="currentYear"></span> ResumeCraft.
+                All rights reserved.
+            </p>
+
+            <p>
+                Build Your Professional Identity. Create Your Future.
+            </p>
+
+        </div>
+
+    </footer>
+
+
+    <!-- JAVASCRIPT -->
+
+    <script src="js/app.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/jspdf@2.5.2/dist/jspdf.umd.min.js"></script>
+    <script src="js/review.js"></script>
+    <script src="js/pdf.js"></script>
+
+</body>
+
+</html>

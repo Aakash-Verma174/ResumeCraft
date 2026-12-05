@@ -1,0 +1,606 @@
+
+/* =====================================
+   RESUMECRAFT - PROFESSIONAL RESPONSIVE
+===================================== */
+
+/* Global responsive fixes */
+
+html {
+    width: 100%;
+    overflow-x: hidden;
+    scroll-behavior: smooth;
+}
+
+body {
+    width: 100%;
+    max-width: 100%;
+    overflow-x: hidden;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+button,
+input,
+textarea,
+select {
+    font: inherit;
+    max-width: 100%;
+}
+
+.hero,
+.builder-layout,
+.form-grid,
+.features-grid,
+.templates-grid,
+.editor-panel,
+.preview-panel {
+    min-width: 0;
+}
+
+/* =====================================
+   LARGE DESKTOP - 1200px AND ABOVE
+===================================== */
+
+@media (min-width: 1200px) {
+
+    .builder-container {
+        width: min(1440px, 94%);
+        margin-inline: auto;
+    }
+
+    .builder-layout {
+        grid-template-columns:
+            minmax(0, 1.05fr)
+            minmax(0, 0.95fr);
+        gap: 28px;
+    }
+
+    .editor-panel {
+        max-height: calc(100vh - 40px);
+        overflow-y: auto;
+    }
+
+    .preview-panel {
+        position: sticky;
+        top: 20px;
+        max-height: calc(100vh - 40px);
+        overflow-y: auto;
+    }
+}
+
+/* =====================================
+   LAPTOPS - 901px TO 1199px
+===================================== */
+
+@media (min-width: 901px) and (max-width: 1199px) {
+
+    .builder-container {
+        width: 96%;
+    }
+
+    .builder-layout {
+        grid-template-columns:
+            minmax(0, 1fr)
+            minmax(0, 0.9fr);
+        gap: 16px;
+    }
+
+    .editor-panel,
+    .preview-panel {
+        padding: 18px;
+    }
+
+    .editor-panel {
+        max-height: calc(100vh - 30px);
+        overflow-y: auto;
+    }
+
+    .preview-panel {
+        position: sticky;
+        top: 15px;
+        max-height: calc(100vh - 30px);
+        overflow-y: auto;
+    }
+
+    .resume-preview {
+        padding: 20px;
+    }
+}
+
+/* =====================================
+   TABLETS - 601px TO 900px
+===================================== */
+
+@media (min-width: 601px) and (max-width: 900px) {
+
+    /* Homepage navigation */
+
+    .navbar .nav-button {
+        display: none;
+    }
+
+    /* Homepage */
+
+    .hero {
+        grid-template-columns: 1fr;
+        gap: 35px;
+        padding-top: 65px;
+        padding-bottom: 55px;
+    }
+
+    .hero-content {
+        max-width: 650px;
+        margin-inline: auto;
+        text-align: center;
+    }
+
+    .hero-description {
+        margin-inline: auto;
+    }
+
+    .hero-buttons {
+        justify-content: center;
+    }
+
+    .hero-visual {
+        width: 100%;
+        max-width: 550px;
+        margin-inline: auto;
+    }
+
+    .features-grid,
+    .templates-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    /* Builder */
+
+    .builder-container {
+        width: 94%;
+        padding-top: 35px;
+    }
+
+    .builder-layout {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 22px;
+    }
+
+    .editor-panel,
+    .preview-panel {
+        width: 100%;
+        max-height: none;
+        overflow: visible;
+        position: static;
+        padding: 22px;
+    }
+
+    .form-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .resume-preview-wrapper {
+        max-width: 650px;
+        margin-inline: auto;
+    }
+
+    .ats-panel {
+        max-width: 650px;
+        margin-inline: auto;
+    }
+}
+
+/* =====================================
+   MOBILE - UP TO 600px
+===================================== */
+
+@media (max-width: 600px) {
+
+    /* General spacing */
+
+    .container,
+    .builder-container {
+        width: 92%;
+        margin-inline: auto;
+    }
+
+    /* Navigation */
+
+    .navbar {
+        width: 100%;
+        padding: 13px 4%;
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        justify-content: space-between;
+        gap: 12px;
+    }
+
+    .navbar .nav-button {
+        display: none;
+    }
+
+    .logo {
+        font-size: 18px;
+    }
+
+    .nav-links {
+        width: 100%;
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        justify-content: center;
+        gap: 12px 22px;
+    }
+
+    .nav-links a {
+        font-size: 12px;
+    }
+
+    /* Homepage hero */
+
+    .hero {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 32px;
+        padding: 48px 4% 40px;
+        text-align: center;
+    }
+
+    .hero-content {
+        width: 100%;
+        margin: 0 auto;
+    }
+
+    .hero-content h1 {
+        font-size: clamp(30px, 8vw, 39px);
+        line-height: 1.2;
+    }
+
+    .hero-description {
+        max-width: 450px;
+        margin: 15px auto 22px;
+        font-size: 14px;
+        line-height: 1.7;
+    }
+
+    .hero-buttons {
+        display: flex;
+        flex-direction: column;
+        width: 100%;
+        gap: 12px;
+    }
+
+    .hero-buttons a {
+        width: 100%;
+        justify-content: center;
+    }
+
+    .hero-visual {
+        width: 100%;
+        margin-inline: auto;
+    }
+
+    /* Homepage sections */
+
+    .features-grid,
+    .templates-grid {
+        grid-template-columns: 1fr;
+        gap: 16px;
+    }
+
+    .section-heading {
+        text-align: center;
+    }
+
+    .section-heading h2 {
+        font-size: 26px;
+    }
+
+    .privacy-section {
+        padding: 35px 20px;
+    }
+
+    /* Builder navigation */
+
+    .builder-nav-actions {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        justify-content: flex-end;
+        gap: 7px;
+    }
+
+    .save-status {
+        display: none;
+    }
+
+    .clear-button,
+    .download-button {
+        padding: 9px 12px;
+        font-size: 11px;
+        white-space: nowrap;
+    }
+
+    /* Builder heading */
+
+    .builder-container {
+        padding-top: 28px;
+        padding-bottom: 45px;
+    }
+
+    .builder-heading {
+        margin-bottom: 22px;
+    }
+
+    .builder-heading h1 {
+        font-size: 27px;
+        line-height: 1.25;
+    }
+
+    .builder-heading p {
+        font-size: 13px;
+        line-height: 1.7;
+    }
+
+    .privacy-indicator {
+        font-size: 11px;
+        line-height: 1.5;
+    }
+
+    /* Builder panels */
+
+    .builder-layout {
+        display: flex;
+        flex-direction: column;
+        gap: 18px;
+    }
+
+    .editor-panel,
+    .preview-panel {
+        width: 100%;
+        padding: 15px;
+        border-radius: 13px;
+        position: static;
+        max-height: none;
+        overflow: visible;
+    }
+
+    .editor-heading,
+    .preview-heading {
+        margin-bottom: 18px;
+        flex-wrap: wrap;
+    }
+
+    .editor-heading h2,
+    .preview-heading h2 {
+        font-size: 17px;
+    }
+
+    /* Form sections */
+
+    .form-section {
+        padding: 14px;
+        margin-bottom: 17px;
+        border-radius: 10px;
+    }
+
+    .form-section-heading {
+        margin-bottom: 15px;
+    }
+
+    .form-section-heading h3 {
+        font-size: 14px;
+    }
+
+    .form-grid {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 14px;
+    }
+
+    .form-group {
+        width: 100%;
+    }
+
+    .form-group label {
+        font-size: 12px;
+    }
+
+    .form-group input,
+    .form-group textarea,
+    .form-group select {
+        width: 100%;
+        min-height: 44px;
+        padding: 12px;
+        font-size: 14px;
+    }
+
+    .form-group textarea {
+        min-height: 95px;
+    }
+
+    /* Repeatable entries */
+
+    .entry-card {
+        padding: 12px;
+        margin-bottom: 12px;
+    }
+
+    .entry-card-heading {
+        flex-wrap: wrap;
+    }
+
+    .entry-card-heading h4 {
+        font-size: 13px;
+    }
+
+    .remove-entry {
+        min-height: 34px;
+    }
+
+    .add-entry {
+        min-height: 44px;
+        font-size: 12px;
+    }
+
+    /* Template selection */
+
+    .template-selector select {
+        width: 100%;
+        min-height: 44px;
+        font-size: 14px;
+    }
+
+    /* Resume preview */
+
+    .resume-preview-wrapper {
+        width: 100%;
+        padding: 7px;
+        overflow-x: auto;
+        border-radius: 8px;
+    }
+
+    .resume-preview {
+        width: 100%;
+        min-width: 0;
+        min-height: 500px;
+        padding: 16px;
+    }
+
+    .resume-preview .resume-name {
+        font-size: 22px;
+    }
+
+    .resume-preview .resume-contact {
+        gap: 5px 8px;
+        font-size: 9px;
+    }
+
+    .resume-preview .resume-section-title {
+        font-size: 12px;
+    }
+
+    .resume-preview .resume-item-title {
+        font-size: 11px;
+    }
+
+    .resume-preview .resume-item-description,
+    .resume-preview li {
+        font-size: 10px;
+    }
+
+    .template-developer .resume-header {
+        margin: -16px -16px 17px;
+        padding: 14px;
+    }
+
+    /* ATS checklist */
+
+    .ats-panel {
+        width: 100%;
+        margin-top: 18px;
+        padding: 15px;
+    }
+
+    .ats-panel li {
+        font-size: 12px;
+        line-height: 1.5;
+    }
+
+    .preview-privacy {
+        font-size: 10px;
+    }
+
+    /* Footer */
+
+    .footer {
+        padding-left: 5%;
+        padding-right: 5%;
+    }
+
+    .footer-bottom {
+        flex-wrap: wrap;
+        gap: 10px;
+        text-align: center;
+    }
+}
+
+/* =====================================
+   SMALL ANDROID PHONES - UP TO 380px
+===================================== */
+
+@media (max-width: 380px) {
+
+    .container,
+    .builder-container {
+        width: 94%;
+    }
+
+    .navbar {
+        padding-inline: 3%;
+    }
+
+    .logo {
+        font-size: 16px;
+    }
+
+    .nav-links {
+        gap: 10px 15px;
+    }
+
+    .nav-links a {
+        font-size: 11px;
+    }
+
+    .builder-nav-actions {
+        gap: 5px;
+    }
+
+    .clear-button,
+    .download-button {
+        padding: 8px 9px;
+        font-size: 10px;
+    }
+
+    .builder-heading h1 {
+        font-size: 24px;
+    }
+
+    .editor-panel,
+    .preview-panel {
+        padding: 11px;
+    }
+
+    .form-section {
+        padding: 11px;
+    }
+
+    .resume-preview {
+        padding: 12px;
+    }
+
+    .template-developer .resume-header {
+        margin: -12px -12px 15px;
+    }
+}
+
+/* =====================================
+   ACCESSIBILITY
+===================================== */
+
+@media (prefers-reduced-motion: reduce) {
+
+    html {
+        scroll-behavior: auto;
+    }
+
+    *,
+    *::before,
+    *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+    }
+}

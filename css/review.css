@@ -1,0 +1,343 @@
+
+/* =================================
+   RESUMECRAFT - REVIEW PAGE
+================================= */
+
+.review-container {
+    width: min(1200px, 94%);
+    margin: 45px auto 70px;
+}
+
+/* PAGE HEADING */
+
+.review-heading {
+    margin-bottom: 28px;
+    text-align: center;
+}
+
+.review-heading h1 {
+    margin-bottom: 10px;
+    color: #f8fafc;
+    font-size: clamp(26px, 4vw, 36px);
+    font-weight: 750;
+}
+
+.review-heading p {
+    color: #94a3b8;
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+/* TOOLBAR */
+
+.review-toolbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 18px;
+    margin-bottom: 25px;
+    padding: 18px;
+    background: #111d32;
+    border: 1px solid #263b60;
+    border-radius: 13px;
+}
+
+.review-template {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    flex: 1;
+    min-width: 220px;
+    max-width: 350px;
+}
+
+.review-template label {
+    color: #cbd5e1;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.review-template select {
+    width: 100%;
+    min-height: 43px;
+    padding: 9px 12px;
+    color: #f8fafc;
+    background: #1e293b;
+    border: 1px solid #3b4d69;
+    border-radius: 8px;
+    outline: none;
+    font-size: 13px;
+    cursor: pointer;
+    transition: border-color 0.2s ease;
+}
+
+.review-template select:focus {
+    border-color: #60a5fa;
+}
+
+/* ACTION BUTTONS */
+
+.review-actions {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.review-actions button {
+    min-height: 43px;
+    padding: 11px 19px;
+    border: 1px solid #3b4d69;
+    border-radius: 8px;
+    color: #e2e8f0;
+    background: #1e293b;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.review-actions button:hover {
+    transform: translateY(-2px);
+}
+
+.review-actions .edit-resume-btn:hover {
+    border-color: #60a5fa;
+    background: #263852;
+}
+
+.review-actions .download-pdf-btn {
+    color: #ffffff;
+    background: #2563eb;
+    border-color: #2563eb;
+}
+
+.review-actions .download-pdf-btn:hover {
+    background: #1d4ed8;
+    border-color: #1d4ed8;
+}
+
+.review-actions button:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+    transform: none;
+}
+
+/* DOCUMENT AREA */
+
+.resume-document-section {
+    padding: 30px;
+    background: #101b2d;
+    border: 1px solid #263b60;
+    border-radius: 15px;
+}
+
+.document-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-bottom: 22px;
+}
+
+.document-heading h2 {
+    color: #f8fafc;
+    font-size: 18px;
+}
+
+.document-status {
+    color: #86efac;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.document-wrapper {
+    width: 100%;
+    max-width: 850px;
+    margin: 0 auto;
+    overflow: visible;
+}
+
+.resume-preview {
+    width: 100%;
+    margin: 0 auto;
+}
+
+/* EMPTY PREVIEW */
+
+.preview-empty {
+    min-height: 350px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 30px;
+    text-align: center;
+    color: #94a3b8;
+}
+
+.preview-empty-icon {
+    margin-bottom: 15px;
+    font-size: 42px;
+}
+
+.preview-empty h3 {
+    margin-bottom: 10px;
+    color: #e2e8f0;
+    font-size: 19px;
+}
+
+.preview-empty p {
+    max-width: 400px;
+    font-size: 13px;
+    line-height: 1.7;
+}
+
+/* ATS CHECKLIST */
+
+.review-ats-panel {
+    max-width: 850px;
+    margin: 25px auto 0;
+    padding: 23px;
+    background: #111d32;
+    border: 1px solid #263b60;
+    border-radius: 13px;
+}
+
+.ats-heading {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 12px;
+}
+
+.ats-heading h2 {
+    color: #f8fafc;
+    font-size: 17px;
+}
+
+.ats-icon {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 27px;
+    height: 27px;
+    color: #86efac;
+    background: rgba(22, 163, 74, 0.12);
+    border-radius: 50%;
+}
+
+.ats-note {
+    margin-bottom: 17px;
+    color: #94a3b8;
+    font-size: 12px;
+    line-height: 1.7;
+}
+
+.review-ats-panel ul {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px;
+    padding: 0;
+    list-style: none;
+}
+
+.review-ats-panel li {
+    padding: 11px 13px;
+    color: #94a3b8;
+    background: #1e293b;
+    border-radius: 8px;
+    font-size: 13px;
+}
+
+.review-ats-panel li.check-passed {
+    color: #86efac;
+    background: rgba(22, 163, 74, 0.12);
+}
+
+/* PRIVACY NOTE */
+
+.review-privacy {
+    max-width: 850px;
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    margin: 20px auto 0;
+    padding: 15px;
+    color: #94a3b8;
+    background: rgba(37, 99, 235, 0.07);
+    border: 1px solid rgba(59, 130, 246, 0.2);
+    border-radius: 10px;
+    font-size: 12px;
+    line-height: 1.7;
+}
+
+.review-privacy p {
+    margin: 0;
+}
+
+/* ACCESSIBILITY */
+
+.review-actions button:focus-visible,
+.review-template select:focus-visible {
+    outline: 2px solid #93c5fd;
+    outline-offset: 3px;
+}
+
+/* TABLET AND MOBILE */
+
+@media (max-width: 700px) {
+
+    .review-container {
+        width: 96%;
+        margin: 28px auto 45px;
+    }
+
+    .review-toolbar {
+        align-items: stretch;
+    }
+
+    .review-template {
+        max-width: none;
+    }
+
+    .review-actions {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .review-actions button {
+        width: 100%;
+    }
+
+    .resume-document-section {
+        padding: 15px 10px;
+    }
+
+    .document-heading {
+        align-items: flex-start;
+    }
+
+    .review-ats-panel ul {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* SMALL MOBILE */
+
+@media (max-width: 380px) {
+
+    .review-actions {
+        grid-template-columns: 1fr;
+    }
+
+    .review-actions button {
+        width: 100%;
+    }
+
+    .review-ats-panel {
+        padding: 16px;
+    }
+}
