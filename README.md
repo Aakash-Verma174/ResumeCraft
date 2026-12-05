@@ -150,13 +150,13 @@ Some features that could be added in future versions:
 
 ## 👨‍💻 Developer
 
-**Designed & Developed by: Your Name**
+**Designed & Developed by: Aakash Verma**
 
 🎓 B.Tech Computer Engineering Student
 
-🔗 GitHub: YOUR_GITHUB_PROFILE_URL
+🔗 GitHub: https://www.github.com/Aakash-Verma174
 
-🔗 LinkedIn: YOUR_LINKEDIN_PROFILE_URL
+🔗 LinkedIn: https://www.linkedin.com/in/aakash-verma-2a01b6378?utm_source=share_via&utm_content=profile&utm_medium=member_android
 
 ---
 
