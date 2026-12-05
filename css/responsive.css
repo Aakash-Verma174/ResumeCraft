@@ -1,9 +1,9 @@
 
 /* =====================================
-   RESUMECRAFT - PROFESSIONAL RESPONSIVE
+   RESUMECRAFT - RESPONSIVE STYLES
 ===================================== */
 
-/* Global responsive fixes */
+/* GLOBAL RESPONSIVE FIXES */
 
 html {
     width: 100%;
@@ -33,15 +33,15 @@ select {
 .hero,
 .builder-layout,
 .form-grid,
-.features-grid,
-.templates-grid,
+.feature-grid,
+.template-grid,
 .editor-panel,
 .preview-panel {
     min-width: 0;
 }
 
 /* =====================================
-   LARGE DESKTOP - 1200px AND ABOVE
+   LARGE DESKTOP
 ===================================== */
 
 @media (min-width: 1200px) {
@@ -69,10 +69,15 @@ select {
         max-height: calc(100vh - 40px);
         overflow-y: auto;
     }
+
+    .hero {
+        padding-left: 8%;
+        padding-right: 8%;
+    }
 }
 
 /* =====================================
-   LAPTOPS - 901px TO 1199px
+   LAPTOPS
 ===================================== */
 
 @media (min-width: 901px) and (max-width: 1199px) {
@@ -108,27 +113,54 @@ select {
     .resume-preview {
         padding: 20px;
     }
+
+    .hero {
+        grid-template-columns: 1fr 0.9fr;
+        gap: 30px;
+        padding: 75px 5%;
+    }
+
+    .hero h1 {
+        font-size: clamp(36px, 4.5vw, 55px);
+    }
+
+    .resume-card {
+        width: min(320px, 100%);
+    }
+
+    .feature-grid,
+    .template-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
 }
 
 /* =====================================
-   TABLETS - 601px TO 900px
+   TABLETS
 ===================================== */
 
 @media (min-width: 601px) and (max-width: 900px) {
 
-    /* Homepage navigation */
+    /* Navigation */
+
+    .navbar {
+        padding: 14px 5%;
+    }
 
     .navbar .nav-button {
         display: none;
     }
 
-    /* Homepage */
+    .nav-links {
+        gap: 20px;
+    }
+
+    /* Homepage hero */
 
     .hero {
         grid-template-columns: 1fr;
         gap: 35px;
-        padding-top: 65px;
-        padding-bottom: 55px;
+        min-height: auto;
+        padding: 65px 7% 55px;
     }
 
     .hero-content {
@@ -137,7 +169,7 @@ select {
         text-align: center;
     }
 
-    .hero-description {
+    .hero-content > p {
         margin-inline: auto;
     }
 
@@ -145,14 +177,29 @@ select {
         justify-content: center;
     }
 
+    .hero-trust {
+        justify-content: center;
+    }
+
     .hero-visual {
         width: 100%;
         max-width: 550px;
         margin-inline: auto;
+        min-height: 440px;
     }
 
-    .features-grid,
-    .templates-grid {
+    .floating-tag {
+        right: 5px;
+    }
+
+    /* Homepage sections */
+
+    .section {
+        padding: 75px 6%;
+    }
+
+    .feature-grid,
+    .template-grid {
         grid-template-columns: repeat(2, minmax(0, 1fr));
     }
 
@@ -193,7 +240,7 @@ select {
 }
 
 /* =====================================
-   MOBILE - UP TO 600px
+   MOBILE PHONES
 ===================================== */
 
 @media (max-width: 600px) {
@@ -243,9 +290,10 @@ select {
 
     .hero {
         display: grid;
-        grid-template-columns: 1fr;
-        gap: 32px;
-        padding: 48px 4% 40px;
+        grid-template-columns: minmax(0, 1fr);
+        gap: 30px;
+        min-height: auto;
+        padding: 48px 5% 40px;
         text-align: center;
     }
 
@@ -254,12 +302,20 @@ select {
         margin: 0 auto;
     }
 
-    .hero-content h1 {
-        font-size: clamp(30px, 8vw, 39px);
-        line-height: 1.2;
+    .hero-badge {
+        font-size: 11px;
+        padding: 7px 11px;
+        margin-bottom: 18px;
     }
 
-    .hero-description {
+    .hero h1 {
+        font-size: clamp(30px, 8vw, 39px);
+        line-height: 1.2;
+        letter-spacing: -1px;
+        margin-bottom: 18px;
+    }
+
+    .hero-content > p {
         max-width: 450px;
         margin: 15px auto 22px;
         font-size: 14px;
@@ -278,29 +334,99 @@ select {
         justify-content: center;
     }
 
+    .hero-trust {
+        justify-content: center;
+        gap: 10px 16px;
+        margin-top: 25px;
+    }
+
+    .hero-trust div {
+        font-size: 11px;
+    }
+
+    /* Hero resume illustration */
+
     .hero-visual {
         width: 100%;
+        min-height: 390px;
         margin-inline: auto;
+    }
+
+    .resume-card {
+        width: min(300px, 85%);
+        min-height: 380px;
+        padding: 22px;
+    }
+
+    .resume-top h2 {
+        font-size: 18px;
+    }
+
+    .glow-circle {
+        width: 250px;
+        height: 250px;
+    }
+
+    .floating-tag {
+        right: 0;
+        bottom: 15px;
+        padding: 10px 12px;
+        font-size: 10px;
     }
 
     /* Homepage sections */
 
-    .features-grid,
-    .templates-grid {
-        grid-template-columns: 1fr;
-        gap: 16px;
+    .section {
+        padding: 60px 5%;
     }
 
     .section-heading {
         text-align: center;
+        margin-bottom: 35px;
     }
 
     .section-heading h2 {
         font-size: 26px;
     }
 
+    .section-heading p {
+        font-size: 13px;
+    }
+
+    .feature-grid,
+    .template-grid {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 16px;
+    }
+
+    .feature-card {
+        padding: 23px 20px;
+    }
+
+    .template-card {
+        padding: 14px;
+    }
+
+    .template-preview {
+        height: 210px;
+    }
+
+    .template-action {
+        margin-top: 30px;
+    }
+
+    /* Privacy section */
+
     .privacy-section {
-        padding: 35px 20px;
+        padding: 45px 6%;
+    }
+
+    .privacy-content h2 {
+        font-size: 28px;
+    }
+
+    .privacy-content p {
+        font-size: 13px;
     }
 
     /* Builder navigation */
@@ -516,8 +642,11 @@ select {
     /* Footer */
 
     .footer {
-        padding-left: 5%;
-        padding-right: 5%;
+        padding: 45px 5% 20px;
+    }
+
+    .footer-links {
+        gap: 15px;
     }
 
     .footer-bottom {
@@ -528,7 +657,7 @@ select {
 }
 
 /* =====================================
-   SMALL ANDROID PHONES - UP TO 380px
+   SMALL PHONES
 ===================================== */
 
 @media (max-width: 380px) {
@@ -552,6 +681,28 @@ select {
 
     .nav-links a {
         font-size: 11px;
+    }
+
+    .hero {
+        padding-inline: 4%;
+    }
+
+    .hero h1 {
+        font-size: 30px;
+    }
+
+    .hero-visual {
+        min-height: 360px;
+    }
+
+    .resume-card {
+        width: 88%;
+        padding: 18px;
+    }
+
+    .floating-tag {
+        font-size: 9px;
+        padding: 8px 10px;
     }
 
     .builder-nav-actions {
